@@ -1,4 +1,4 @@
-// 1. Pegando os elementos do HTML
+
 const form = document.getElementById('form-tarefa');
 const inputNome = document.getElementById('nome-tarefa');
 const inputDescricao = document.getElementById('descricao-tarefa');
