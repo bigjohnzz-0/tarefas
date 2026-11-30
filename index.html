@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Minha Lista de Tarefas</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Minha Lista de Tarefas</h1>
+      <p>Organize suas atividades escolares de forma simples e prática</p>
+    </header>
+
+    <div id="mensagem-feedback" class="mensagem oculto"></div>
+
+    <form id="form-tarefa">
+      <div class="campo">
+        <label for="nome-tarefa">Nome da Tarefa *</label>
+        <input type="text" id="nome-tarefa" placeholder="Ex: Trabalho de História">
+      </div>
+
+      <div class="campo">
+        <label for="descricao-tarefa">Descrição *</label>
+        <textarea id="descricao-tarefa" rows="3" placeholder="Ex: Pesquisar sobre a Revolução Industrial e entregar até sexta-feira."></textarea>
+      </div>
+
+      <button type="submit" class="btn-adicionar">Adicionar Tarefa</button>
+    </form>
+    <section class="lista-secao">
+      <h2>Atividades Cadastradas</h2>
+      <ul id="lista-tarefas">
+      </ul>
+      <p id="aviso-vazio" class="aviso-vazio">Nenhuma tarefa cadastrada no momento.</p>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
